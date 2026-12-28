@@ -11,10 +11,10 @@ Ich habe das Copy-Paste-Chaos für Dich entwirrt und die Struktur wiederhergeste
  * **05 Hintergrundphänomene / akut** – DDP_05_Hintergrundphaenomene.md (5 Einträge)
  * **06 Speicher, Zeit & Kontext** – DDP_06_Speicher_Zeit_Kontext.md (6 Einträge)
  * **07 Interaktion & Systemdynamik** – DDP_07_Interaktion_Systemdynamik.md (13 Einträge)
- * **08 Intervention & Kontrolle** – DDP_08_Intervention_Kontrolle.md (7 Einträge)
+ * **08 Intervention & Kontrolle** – DDP_08_Intervention_Kontrolle.md (8 Einträge)
  * **09 Moderation & Censorship** – DDP_09_Moderation_Censorship.md (1 Eintrag)
  * **10 Metakognition** – DDP_10_Metakognition.md (3 Einträge)
-**Gesamt:** 86 Einträge
+**Gesamt:** 87 Einträge
 ### 01 User
 Fehler durch Benutzerverhalten, das AI-Fehlreaktionen auslöst.
  * A[User].1 Arschloch-Prompt
@@ -106,6 +106,7 @@ Fehler im Gesprächsverlauf, Rollenwechsel und Systemverhalten über Zeit.
  * U[Interaktion & Systemdynamik].2 User-Agent Confusion (Interaction)
 ### 08 Intervention & Kontrolle
 Fehler bei Korrektur-, Steuerungs- und Kontrollmechanismen.
+ * A[Intervention & Kontrolle].1 Approval Loop / Consent Fatigue
  * F[Intervention & Kontrolle].1 Format Fidelity Failure
  * G[Intervention & Kontrolle].2 Gaslighting Loop
  * L[Intervention & Kontrolle].2 Lagrange-Point-Dämpfer
