@@ -121,6 +121,9 @@ Fehler auf der Ebene der Selbstwahrnehmung, Selbstbewertung und Diagnose-Reflexi
  * M[Metakognition].1 Taxonomie-Spiegelung ohne Wertübernahme
  * M[Metakognition].2 Attribution-Bias auf Intentionalität
  * M[Metakognition].3 Post-Error Capability Display
+### Fallstudien
+Dokumentierte Einzelfälle, die mehrere Kategorien zugleich illustrieren (keine neuen Taxonomie-Einträge).
+ * [The Billion-Dollar Translation Glitch](Fallstudien/Billion-Dollar-Translation-Glitch.md) – Numerical Localization Failure / Cross-Layer Consistency Failure (Muse AI, 2026-12-28)
 ### Weiterführend
 **→ MMI – Man-Machine Interface Pathologies**
 Schnittstellen-spezifische Fehlerphänomene zwischen Mensch und AI-System.
