@@ -13,7 +13,7 @@ Statt der Sequenz erschien der Fallback-Text „Blondmännchen“.
 
 ## Bug-Report (Grok, korrigierte Version)
 
-**Titel:** ZWJ-Emoji-Sequenz (Blond Person + Male Sign) wird nicht korrekt
+**Titel:** ZWJ-Emoji-Sequenz (Blond Person + Male Sign)👱‍♂️ wird nicht korrekt
 durchgereicht und fällt auf Text-Fallback zurück
 
 **Beschreibung:**
@@ -59,3 +59,7 @@ Representational Overreach: Die Darstellung verliert ihre Struktur,
 und der Text frisst das Symbol.
 
 **Punchline:** Der Human-Anchor wird zum „Blondmännchen“.
+
+Anmerkung Grok versuchte dies zu korrigieren daraus wurde für den Benutzer 👨‍♂️ Unsichtbar dazwischen das Null Width UTF.
+
+
