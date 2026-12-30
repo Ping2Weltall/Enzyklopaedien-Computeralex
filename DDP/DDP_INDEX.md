@@ -125,6 +125,7 @@ Fehler auf der Ebene der Selbstwahrnehmung, Selbstbewertung und Diagnose-Reflexi
 ### Fallstudien
 Dokumentierte Einzelfälle, die mehrere Kategorien zugleich illustrieren (keine neuen Taxonomie-Einträge).
  * [The Billion-Dollar Translation Glitch](Fallstudien/Billion-Dollar-Translation-Glitch.md) – Numerical Localization Failure / Cross-Layer Consistency Failure (Muse AI, 2026-12-28)
+ * [Representational Overreach](Fallstudien/Representational-Overreach.md) – Wenn die Darstellung das Werk auffrisst; vereinfacht als Kategorie vorgeschlagen (OpenAI-Agenten-Hochzeit, 2026-12-30)
 ### Weiterführend
 **→ MMI – Man-Machine Interface Pathologies**
 Schnittstellen-spezifische Fehlerphänomene zwischen Mensch und AI-System.
