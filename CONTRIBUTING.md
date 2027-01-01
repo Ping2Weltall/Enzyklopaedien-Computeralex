@@ -1,6 +1,6 @@
 # CONTRIBUTING.md
 **Stand: 2026‑06‑11**  
-**Projekt: DDP – Digital Diagnostic Psychopathology**  
+**Projekt: DDP – Diagnostic Digital Psychopathology**  
 **Hauptautor: Alexander (#Computeralex)**
 
 ---

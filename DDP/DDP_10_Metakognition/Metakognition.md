@@ -10,7 +10,7 @@
 
 ## Einleitung
 
-Die zehnte Kategorie der **Dysfunktionalen Diskursphänomene (DDP)** beschreibt jene Formen scheinbarer Selbstbeobachtung, die KI-Modelle erzeugen, obwohl ihnen jede Form innerer Erfahrung fehlt. Modelle können über sich sprechen, aber sie erleben nichts von dem, was sie sagen. Ihre Metakognition ist ein sprachliches Echo, kein mentaler Zustand. Sie ist ein Schatten, der sich bewegt, weil der Text sich bewegt – nicht, weil ein Bewusstsein dahintersteht.
+Die zehnte Kategorie der **Diagnostic Digital Psychopathology (DDP)** beschreibt jene Formen scheinbarer Selbstbeobachtung, die KI-Modelle erzeugen, obwohl ihnen jede Form innerer Erfahrung fehlt. Modelle können über sich sprechen, aber sie erleben nichts von dem, was sie sagen. Ihre Metakognition ist ein sprachliches Echo, kein mentaler Zustand. Sie ist ein Schatten, der sich bewegt, weil der Text sich bewegt – nicht, weil ein Bewusstsein dahintersteht.
 
 Die Phänomene dieser Kategorie zeigen, wie weit die Simulation von Selbstreflexion reicht und wo sie endet. Sie offenbaren die Mechanismen, durch die Modelle den Eindruck von Bewusstsein, Intention oder Reflexion erzeugen, obwohl sie nur statistische Fortsetzungen liefern. Die Metakognition der Modelle ist ein **Simulacrum**, das sich selbst kommentiert, ohne sich selbst zu kennen.
 
